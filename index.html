@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pham Ba Quang - Professional Portfolio</title>
+    <style>
+        /* CSS Styles */
+        :root {
+            --bg-color: #1e1e1e;
+            --text-color: #f0f0f0;
+            --accent-color: #d9774b;
+            --card-bg: #2d2d2d;
+            --nav-bg: #151515;
+            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--nav-bg);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Header / Hero Section */
+        header {
+            padding: 80px 50px;
+            max-width: 1000px;
+            margin: auto;
+            border-bottom: 1px solid #444;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        .highlight-note {
+            background-color: rgba(217, 119, 75, 0.2);
+            color: #ffb491;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-style: italic;
+            font-size: 0.9em;
+        }
+
+        /* Content Sections */
+        section {
+            padding: 50px;
+            max-width: 1000px;
+            margin: auto;
+            border-bottom: 1px solid #444;
+        }
+
+        h3 {
+            color: var(--accent-color);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        /* Artifact Grid */
+        .artifact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            font-size: 1.2rem;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+        }
+
+        /* Document Styling */
+        .document-box {
+            background-color: #252525;
+            padding: 30px;
+            border-radius: 5px;
+            font-family: 'Calibri', 'Arial', sans-serif; /* Clean typography per rubric */
+            color: #e0e0e0;
+            margin-top: 20px;
+        }
+
+        .cv-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .cv-section-title {
+            text-transform: uppercase;
+            font-weight: bold;
+            border-bottom: 1px solid var(--accent-color);
+            margin-top: 20px;
+            padding-bottom: 5px;
+            color: var(--accent-color);
+        }
+
+        .cv-item {
+            margin-top: 15px;
+        }
+
+        .cv-item-title {
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Footer / Contact */
+        footer {
+            background-color: var(--nav-bg);
+            padding: 40px 50px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <div><strong>Pham Ba Quang</strong></div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#sop">Statement of Purpose</a>
+            <a href="#artifacts">Exchange Package Artifacts</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header id="about">
+        <h1>Pham Ba Quang</h1>
+        <h2>Electrical Engineering Student | Robotics Researcher | Programmer</h2>
+        <p>I am a highly motivated first-year Electrical Engineering student at VinUniversity with proven experience in robotics research, quantitative finance models, and hardware assembly. I am passionate about utilizing Python and C to build numerical simulations and IoT systems. <span class="highlight-note">[NOTE: I will insert my professional photo here later]</span></p>
+    </header>
+
+    <!-- Statement of Purpose Section -->
+    <section id="sop">
+        <h3>Statement of Purpose</h3>
+        <div class="document-box">
+            <p><strong>A. My Goals:</strong> <span class="highlight-note">[NOTE: I will fill in my clear short/long-term professional/academic goals here later]</span></p>
+            <p><strong>B. Overview:</strong> I selected the <em>Study Exchange Package</em> because studying abroad is a critical step in my academic journey. This portfolio contains my tailored CV highlighting my technical skills and research experience, a formal application letter to my target university, and two strategic recommendation letter requests directed at my professors to support my candidacy.</p>
+            <p><strong>C. Future Connection:</strong> <span class="highlight-note">[NOTE: I will fill in how these artifacts connect to my future plans here later]</span></p>
+        </div>
+    </section>
+
+    <!-- Artifacts Section -->
+    <section id="artifacts">
+        <h3>Study Exchange Package Documents</h3>
+        
+        <!-- Artifact 1: CV -->
+        <div class="card" style="grid-column: 1 / -1; margin-bottom: 30px;">
+            <h4>Artifact 1: Resume / CV</h4>
+            <div class="document-box">
+                <div class="cv-header">
+                    <h2>Pham Ba Quang</h2>
+                    <p>25quang.pb@vinuni.edu.vn | +84 398446698 | <span class="highlight-note">[NOTE: I will fill in my LinkedIn link later]</span></p>
+                </div>
+
+                <div class="cv-section-title">Summary</div>
+                <p>A highly motivated and innovative Electrical Engineering student with proven experience in robotics research and community leadership. Co-authored a published paper on robotic arm control systems and won national awards for both a Lidar-powered rescue robot project and in the Vietnam Physics Olympiad.</p>
+
+                <div class="cv-section-title">Education</div>
+                <div class="cv-item">
+                    <div class="cv-item-title">
+                        <span>VinUniversity</span>
+                        <span>2025 - Present</span>
+                    </div>
+                    <p>B.Sc. in Electrical Engineering</p>
+                </div>
+                <div class="cv-item">
+                    <div class="cv-item-title">
+                        <span>THPT Chuyên Chu Văn An, Hanoi</span>
+                        <span>2022 - 2025</span>
+                    </div>
+                    <p>High School Diploma | GPA 9.9/10</p>
+                </div>
+
+                <div class="cv-section-title">Work Experience</div>
+                <div class="cv-item">
+                    <div class="cv-item-title">
+                        <span>Research Intern, Automation Faculty Lab HUST</span>
+                        <span>2024</span>
+                    </div>
+                    <ul>
+                        <li>Contributed to a research project on disturbance-based control for uncertain robotic arms as part of a collaborative academic team.</li>
+                        <li>Ran numerical simulations and reported data metrics to enhance the mechanical model’s efficiency.</li>
+                        <li>Co-authored a technical publication in the Journal of Science and Technology, Thai Nguyen University.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-section-title">Projects</div>
+                <div class="cv-item">
+                    <div class="cv-item-title">
+                        <span>Lidar-Powered Rescue Robot</span>
+                    </div>
+                    <ul>
+                        <li>Developed a model autonomous robot capable of navigating hazardous environments and locating victims using Lidar technology.</li>
+                        <li>Awarded Second Prize at the 20th National Youth Creativity Contest for innovative engineering application.</li>
+                    </ul>
+                </div>
+
+                <div class="cv-section-title">Awards & Achievements</div>
+                <ul>
+                    <li>ASEAN Scholarship (Full-ride), National University of Singapore</li>
+                    <li>Third Prize, Vietnam Physics Olympiad (2024-2025)</li>
+                    <li>Second Prize, 20th National Youth Creativity Contest</li>
+                    <li>First Prize, Hanoi City Physics Olympiad</li>
+                    <li>Odon Vallet Scholarship</li>
+                </ul>
+
+                <div class="cv-section-title">Publications</div>
+                <p>Nguyen, Hoai Nam et al. (July 2024). "DISTURBANCE ESTIMATOR-BASED CONTROL FOR MANIPULATORS WITH MODEL UNCERTAINTY AND DISTURBANCE". In: TNU Journal of Science and Technology 229.11, pp. 407–412. URL: https://jst.tnu.edu.vn/jst/article/view/10595.</p>
+
+                <div class="cv-section-title">Skills</div>
+                <ul>
+                    <li><strong>Programming:</strong> Python, C</li>
+                    <li><strong>Technical:</strong> Strong foundation in calculus, physical modeling, quantitative logic, and physics problem-solving</li>
+                    <li><strong>Languages:</strong> Vietnamese (Native), English (IELTS 8.0)</li>
+                </ul>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #aaa;"><strong>Process & Feedback Evidence:</strong> <span class="highlight-note">[NOTE: I will add my revision narrative and peer feedback documentation here later]</span></p>
+        </div>
+
+        <div class="artifact-grid">
+            <!-- Artifact 2: Application Essay -->
+            <div class="card">
+                <h4>Artifact 2: Study Exchange Application Letter</h4>
+                <div class="document-box" style="font-size: 0.9rem;">
+                    <p>[Date: <span class="highlight-note">[NOTE: I will fill in the date later]</span>]</p>
+                    <p>VinUniversity<br>
+                    Office <span class="highlight-note">[NOTE: I will fill in the specific office name later]</span></p>
+                    <p>Dear <span class="highlight-note">[NOTE: I will fill in the person's name or Committee later]</span>,</p>
+                    <p>I am writing to express my interest in applying for the <span class="highlight-note">[NOTE: I will fill in the name of the actual Study Exchange Program later]</span> for the upcoming academic year. My name is Pham Ba Quang, Student number <span class="highlight-note">[NOTE: I will fill in my student ID later]</span>. I am currently a first-year student at VinUniversity in the Electrical Engineering program. I am eager to learn from different cultures and educational systems.</p>
+                    <p>In my time at VinUniversity, I have maintained a strong academic focus while participating in intensive robotics research, coding applications in Python and C. Previously, I interned at the HUST Automation Faculty Lab, which resulted in a co-authored robotics control system publication. I believe that this hands-on research experience and strong foundational knowledge in physics and calculus will help me adapt and thrive in a new, rigorous academic environment.</p>
+                    <p>I am particularly inspired by <span class="highlight-note">[NOTE: I will fill in the target country/school here later]</span> because <span class="highlight-note">[NOTE: I will fill in reasons related to academic interests here later]</span>. I am looking forward to the opportunity to immerse myself in this new culture and bring back valuable insights in advanced engineering practices to my peers.</p>
+                    <p>In summary, my proven track record in innovative technical projects makes me an ideal candidate for this exchange program.</p>
+                    <p>Thank you for considering my application.</p>
+                    <p>Sincerely,<br>Pham Ba Quang</p>
+                </div>
+            </div>
+
+            <!-- Artifact 3: Rec Letter 1 -->
+            <div class="card">
+                <h4>Artifact 3: Recommendation Request 1</h4>
+                <div class="document-box" style="font-size: 0.9rem;">
+                    <p>Dear Professor <span class="highlight-note">[NOTE: I will fill in professor's name later]</span>,</p>
+                    <p>I am writing to you to request a letter of recommendation for my application to the <span class="highlight-note">[NOTE: I will fill in the exact program later]</span>.</p>
+                    <p>My name is Pham Ba Quang, a first-year Electrical Engineering student. I was a student in your <span class="highlight-note">[NOTE: I will fill in the class name later]</span> class, where I achieved a <span class="highlight-note">[NOTE: I will fill in my grade later]</span>. <span class="highlight-note">[NOTE: I will fill in a specific project or action that reminds them of me later]</span>.</p>
+                    <p>The recommendation letter needs to be submitted to <span class="highlight-note">[NOTE: I will fill in the submission target later]</span> by <span class="highlight-note">[NOTE: I will fill in the deadline date later]</span>. It would be incredibly helpful if you could specifically highlight my analytical abilities in your class and my dedication to engineering research, as that aligns perfectly with the exchange program's criteria.</p>
+                    <p>Thank you for your precious time. It means a lot to me.</p>
+                    <p>Sincerely,<br>Pham Ba Quang</p>
+                </div>
+            </div>
+
+            <!-- Artifact 4: Rec Letter 2 -->
+            <div class="card">
+                <h4>Artifact 4: Recommendation Request 2</h4>
+                <div class="document-box" style="font-size: 0.9rem;">
+                    <p>Dear Professor <span class="highlight-note">[NOTE: I will fill in the second professor's name later]</span>,</p>
+                    <p>I am writing to you to request a letter of recommendation in support of my upcoming application to the <span class="highlight-note">[NOTE: I will fill in the exact program later]</span>.</p>
+                    <p>My name is Pham Ba Quang, and I had the privilege of taking your <span class="highlight-note">[NOTE: I will fill in the class name later]</span>. During the course, <span class="highlight-note">[NOTE: I will fill in a specific interaction, paper, or grade that stands out later]</span>.</p>
+                    <p>If you are willing to support my application, the letter should be directed to <span class="highlight-note">[NOTE: I will fill in the submission target later]</span> by <span class="highlight-note">[NOTE: I will fill in the deadline date later]</span>. Mentioning my teamwork capabilities and my technical problem-solving skills utilizing Python and C would greatly strengthen my profile.</p>
+                    <p>Thank you for your precious time. It means a lot to me.</p>
+                    <p>Sincerely,<br>Pham Ba Quang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <h3>Let's Work Together!</h3>
+        <p>Email: 25quang.pb@vinuni.edu.vn</p>
+        <p>Phone: +84 398446698</p>
+        <p><span class="highlight-note">[NOTE: I will fill in my LinkedIn URL later]</span></p>
+    </footer>
+
+</body>
+</html>
